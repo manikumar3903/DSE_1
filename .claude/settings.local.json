@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gh --version 2>$null)",
+      "PowerShell(git -C \"d:\\\\Mani_Projects\\\\DSE_1\" status 2>&1)"
+    ]
+  }
+}
